@@ -1,0 +1,271 @@
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+*{
+  font-family: Lato;
+}
+.accent-font {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "GRAD" 0;
+}
+.navbar{
+  padding:7px;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  justify-content: space-between;
+  border-radius: 8px;
+  border-bottom: rgb(31, 71, 29) 1px solid;
+}
+.logo{
+  display: flex;
+  align-items: center;
+}
+.navbar .links{
+font-family: Lato;
+
+}
+.quote{
+  display: flex;
+  gap:20px;
+}
+.qbutton{
+  padding:10px;
+  border:none;
+  font-size: 12px;   
+}
+.navbar a{
+  /* margin-left: 16px; */
+  text-decoration: none;
+  padding:6px;
+}
+
+.navbar a:hover{
+  color:chartreuse;
+
+}
+
+.hero{
+  padding: 15px 20px;
+  border: 3px solid green;
+  border-radius: 8px;
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+.herotxt{
+  display: flex;
+  flex-direction: column;
+   gap:20px;
+}
+.heroimg{
+  margin-right: 40px;
+}
+.herobuttons{
+margin-top: 20px;
+display: flex;
+gap:30px;
+font-size: 20px;
+}
+
+.explorefleet{
+  padding:12px;
+  font-size: large;
+  border: none;
+  background-color: rgb(115, 255, 255);
+  border-radius: 8px;
+}
+.quotehistory{
+   background-color: rgb(115, 255, 255);
+    padding:12px;
+      border-radius: 8px;
+  font-size: large;
+  border: none;
+}
+
+.tagline{
+  color:cornflowerblue;
+  font-weight: 700;
+  font-size: 35px;
+}
+.herotext{
+  color:rgb(157, 167, 176);
+  font-size: large;
+}
+.catchtext{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+.catchphrase{
+  text-align: center;
+  margin-top: 60px;
+  font-size: 20px;
+  color:blue;
+}
+.attract{
+  margin-top:30px;
+  font-size: 50px;
+  text-align:center;
+}
+.contactsales{
+  background-color: blue;
+  padding:10px;
+  border:none;
+  border-radius: 10px;
+  color:white;
+  font-size:20px;
+  margin-top:40px ;
+}
+
+.agree{
+    color:rgb(157, 167, 176);
+    margin-top:10px;
+  font-size: small;
+}
+
+.card{
+  margin-left: 40px;
+  margin-top:0px;
+  height:400px;
+  width: 280px;
+  border: 2px solid red;
+  border-radius: 10px;
+  display: flex;
+  flex: 0 0 230px;
+  flex-direction: column;
+  padding:15px;
+  gap:15px;
+
+}
+.productname{
+  font-weight: 700;
+  font-size: 20px;
+}
+.price{
+  font-weight: 600;
+  margin-top: 4px;
+}
+.buynow{
+  margin-top: auto;
+}
+.buynowbutton{
+  border:none;
+  border-radius: 6px;
+  background-color: rgb(60, 190, 255);
+  font-size: 17px;
+  padding:5px;
+  
+  color:white;
+}
+.product-grid {
+  display: flex;
+
+  overflow-x: auto;       /* scroll sideways inside this box only */
+  scroll-behavior: smooth;
+  padding: 20px 0;
+
+
+}
+
+.product-grid::-webkit-scrollbar {
+  display: none;          /* Chrome, Safari, Edge */
+}
+
+.product-card {
+  flex-shrink: 0;         /* stops cards from squishing to fit */
+ 
+}
+.scroll-btn {
+  position: absolute;
+  right: 24px;              /* pulls it slightly in from the edge, over the peeking card */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;       /* makes it a circle */
+  border: none;
+  background: rgba(80, 80, 80, 0.65); /* translucent dark grey */
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* centers the arrow inside the circle */
+  cursor: pointer;
+  z-index: 10;              /* keeps it floating above the cards */
+}
+
+.scroll-btn:hover {
+  background: rgba(60, 60, 60, 0.85);
+}
+.grid-wrapper {
+  position: relative;
+}
+.amazon-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* exactly 2 equal columns per row */
+  gap: 20px;                             /* space between cards */
+  max-width: 900px;                      /* optional: keeps cards from stretching too wide */
+  margin: 0 auto;     
+  margin-top:50px;                   /* centers the grid on the page */
+}
+
+/* Override the fixed width you set earlier for the horizontal scroll */
+.amazon-grid .product-card {
+  width: auto; /* lets each card fill its half of the row */
+  
+}
+.titletext{
+  margin-top: 50px ;
+  margin-bottom: 10px;
+  margin-left: 50px;
+  font-size: 25px;
+  font-weight: 700;
+  font-style: italic;
+  color:brown;
+}
+.tco-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-left: 10px;
+  background-color: rgb(87, 95, 103);
+  margin-top:55px;
+  border:rgb(60, 190, 255) 3px solid;
+  color:white;
+}
+
+.slider-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 260px;
+}
+
+.slider-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.gmv-slider {
+  width: 100%;
+  accent-color: #10b981; 
+  cursor: pointer;
+}
+
+.b{
+  border-radius: 10px;
+  
+  display: flex;
+  flex-direction: column;
+  height:80px;
+  width: 500px;
+  justify-content: center;
+  padding:10px;
+  font-size: 18px;
+  gap:10px;
+}
