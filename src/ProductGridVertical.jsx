@@ -1,7 +1,7 @@
 import ProductCard from "./ProductCard";
 import { productsvertical } from "./productsv";
 
-function CatalogGrid() {
+function CatalogGrid({onAddToCart}) {
   return (
     <div className="grid-wrapper">
       <div className="titletext">All The Accessories You Could Ever Need.</div>
@@ -13,6 +13,10 @@ function CatalogGrid() {
             price={item.price}
             desc={item.desc}
             img={item.img}
+            imgWidth={item.imgWidth}
+            onAdd={() => {
+              onAddToCart(item);
+            }}
           />
         ))}
       </div>

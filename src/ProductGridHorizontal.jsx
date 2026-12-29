@@ -2,7 +2,7 @@ import { useRef } from "react";
 import ProductCard from "./ProductCard";
 import {productshorizontal} from "./products";
 
-function ProductGrid() {
+function ProductGrid({onAddToCart}) {
   const rowRef = useRef(null);
 
   const slideRight = () => {
@@ -20,6 +20,9 @@ function ProductGrid() {
             price={item.price}
             desc={item.desc}
             img={item.img}
+            imgWidth={item.imgWidth}
+            onAdd={()=>{onAddToCart(item)
+            }}
           />
         ))}
       </div>

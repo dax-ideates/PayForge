@@ -1,4 +1,8 @@
-function ProductCard({ name, price, desc, img, imgWidth }) {
+import { useState } from "react";
+
+function ProductCard({ name, price, desc, img, imgWidth,onAdd }) {
+
+  
   return (
     <div className="card">
       <img
@@ -12,7 +16,7 @@ function ProductCard({ name, price, desc, img, imgWidth }) {
       <div className="productdesc">{desc}</div>
       <div className="price">{price} Only</div>
       <div className="buynow">
-        <button className="buynowbutton">Buy Now!</button>
+        <button className="buynowbutton" onClick={onAdd}>Buy Now!</button>
       </div>
     </div>
   );
