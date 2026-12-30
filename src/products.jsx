@@ -12,7 +12,7 @@ const productshorizontal = [
     price: 4499,
     desc: "Built for the rush. Every payment method, zero downtime and highest success rate.",
     img: "/device-smart-pos-with-dock-700.webp",
-    imgWidth: "70%",
+    
   },
   {
     id: 3,
@@ -20,7 +20,7 @@ const productshorizontal = [
     price: 2499,
     desc: "Perfect for seamless payments anywhere anytime",
     img: "/minipos.jpeg",
-    imgWidth: "70%",
+    
   },
   {
     id: 4,
