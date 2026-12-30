@@ -10,6 +10,7 @@ import ItemCart from './itemcart';
 import { products_in_cart } from './products_in_cart';
 import {  useState } from "react";
 import Footer from './footer';
+import {createBrowserRouter } from 'react-router';
 
 
 function App(){
@@ -32,10 +33,20 @@ function App(){
       return [...prev, { ...product, qty: 1 }];
     });
   }
+
+  const router=createBrowserRouter([
+    {path:"/",
+      element: <Home></Home>
+    },{
+    }
+  ])
+
   return (
+  
     <div>
       <div className="App">
         <Navbar onToggleCart={() => setIsCartOpen(!isCartOpen)} />
+           
         {isCartOpen && (
           <Cart
             inCart={inCart}
@@ -50,8 +61,10 @@ function App(){
         <CatalogGrid onAddToCart={addToCart} />
         <Estimator />
         <Footer/>
+      
       </div>
     </div>
+    
   );
 }
 
