@@ -11,6 +11,7 @@ import { products_in_cart } from './products_in_cart';
 import {  useState } from "react";
 import Footer from './footer';
 
+
 function App(){
 
   const [isCartOpen, setIsCartOpen] = useState(false);
