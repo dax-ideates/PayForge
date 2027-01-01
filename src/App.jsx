@@ -1,66 +1,34 @@
-import Navbar from './navbar';
-import Hero from './hero';
-import Catch from './catch';
-import ProductCard from './ProductCard';
-import ProductGrid from './ProductGridHorizontal';
-import CatalogGrid from './ProductGridVertical';
-import Estimator from './estimator';
-import Cart from './cart';
-import ItemCart from './itemcart';
-import { products_in_cart } from './products_in_cart';
-import {  useState } from "react";
-import Footer from './footer';
-import {createBrowserRouter } from 'react-router';
+import { createBrowserRouter, RouterProvider } from "react-router";
+import RootLayout from "./Layouts/RootLayout";
+import HomePage from "./Page/HomePage";
+import FleetPage from "./Page/FleetPage";
+import TcoPage from "./Page/TcoPage";
+import QuotePage from "./Page/QuotePage";
+import ContactPage from "./Page/ContactPage";
+import NotFoundPage from "./Page/NotFound";
+import PrivacyPolicy from "./Page/PrivacyPolicy";
+import BillingPage from "./Page/BillingPage";
 
+// Built ONCE outside App() so React never recreates the router on re-render
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <RootLayout />,
+    children: [
+      { index: true, element: <HomePage /> },
+      { path: "fleetpage", element: <FleetPage /> },
+      { path: "tco", element: <TcoPage /> },
+      { path: "quote", element: <QuotePage /> },
+      { path: "contact", element: <ContactPage /> },
+      { path: "privacypolicy", element: <PrivacyPolicy /> },
+      { path: "billing", element: <BillingPage /> },
+      { path: "*", element: <NotFoundPage /> },
+    ],
+  },
+]);
 
-function App(){
-
-  const [isCartOpen, setIsCartOpen] = useState(false);
-  const[inCart, setCart] = useState([])
-
-  //normal HELPER FUNCTION. setcart is the setter react se baat karne wala function.
-  function addToCart(product){
-    // Check whether the product is already in the cart.
-    console.log("click you claim");
-    setCart((prev) => { // Pass the previous cart state to the setter.
-      const exists = prev.find((item) => item.id === product.id);
-      if (exists) {
-        return prev.map((item) =>
-          item.id === product.id ? { ...item, qty: item.qty + 1 } : item,
-        );
-      }
-
-      return [...prev, { ...product, qty: 1 }];
-    });
-  }
-
-  
-
-  return (
-  
-    <div>
-      <div className="App">
-        <Navbar onToggleCart={() => setIsCartOpen(!isCartOpen)} />
-           
-        {isCartOpen && (
-          <Cart
-            inCart={inCart}
-            onClose={() => {
-              setIsCartOpen(false);
-            }}
-          />
-        )}
-        <Hero />
-        <Catch />
-        <ProductGrid onAddToCart={addToCart} />
-        <CatalogGrid onAddToCart={addToCart} />
-        <Estimator />
-        <Footer/>
-      
-      </div>
-    </div>
-    
-  );
+function App() {
+  return <RouterProvider router={router} />;
 }
 
 export default App;
