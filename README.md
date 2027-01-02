@@ -1,22 +1,10 @@
 # PayForge — Merchant Payment Fleet & TCO Storefront
 
-A multi-page **React 19 + Vite 8** web app for multi-outlet Indian merchants to browse POS & Soundbox hardware, estimate monthly Total Cost of Ownership (Buy vs. Rental), manage a live shopping cart, review GST-split billing, and save draft quotes.
 
----
 
-## Tech Stack
-
-- **React 19** (`useState`, `useRef`)
-- **React Router 8** (`createBrowserRouter`, `RouterProvider`, `Outlet`, `useOutletContext`, `NavLink`, `Link`, `useNavigate`)
-- **Vite 8** (ES-imported assets bundled from `src/assets/`)
-- **Motion** (`motion` v15 installed)
-- **Plain CSS** (`Lato` & `Google Sans`, responsive layouts)
-
----
 
 ## Key Features
 
-- **Persistent Shell Layout (`RootLayout.jsx`):** Navbar, slide-over Cart drawer, global Toast notification system, and Footer stay mounted across every route so cart & quote state survive page navigation.
 - **Horizontal & Vertical Hardware Catalogs:**
   - Home page features a scrollable **Smart POS + Soundbox** row and a 2-column **Accessories & Add-Ons** grid.
   - Dedicated **Fleet Page** (`/fleetpage`) displays the full 11-product lineup with ₹ Indian number formatting, stock badges, and pricing tags.
@@ -42,20 +30,6 @@ A multi-page **React 19 + Vite 8** web app for multi-outlet Indian merchants to 
 
 ---
 
-## Routes
-
-| Path | Page | Description |
-| :--- | :--- | :--- |
-| `/` | `HomePage` | Hero, CTA section, POS & Accessory grids, TCO Estimator |
-| `/fleetpage` | `FleetPage` | Full 11-item hardware catalog & enterprise banner |
-| `/tco` | `TcoPage` | Standalone TCO Estimator page |
-| `/quote` | `QuotePage` | Saved draft quote history |
-| `/contact` | `ContactPage` | Contact info cards, inquiry form & FAQs |
-| `/billing` | `BillingPage` | Live cart summary, `−`/`+` steppers, payment options & GST split |
-| `/privacypolicy` | `PrivacyPolicy` | Privacy policy page |
-| `*` | `NotFoundPage` | Custom 404 fallback page |
-
----
 
 ## Instructor Testing Walkthrough
 
@@ -97,47 +71,6 @@ Please test the following flows without doing a hard browser refresh between ste
 7. **404 Fallback**
    - Visit a non-existent route (e.g., `/random-page`) and verify the custom **404 — Page Not Found** card renders inside the Navbar/Footer shell.
 
----
-
-## Project Structure
-
-```text
-src/
-├── assets/          # Bundled product, logo, and UI images (ES-imported)
-├── Components/      # Reusable UI components
-│   ├── cart.jsx
-│   ├── catch.jsx
-│   ├── estimator.jsx
-│   ├── footer.jsx
-│   ├── hero.jsx
-│   ├── itemcart.jsx
-│   ├── navbar.jsx
-│   ├── ProductCard.jsx
-│   ├── ProductGridHorizontal.jsx
-│   ├── ProductGridVertical.jsx
-│   ├── QuoteCard.jsx
-│   ├── QuoteGrid.jsx
-│   └── Toast.jsx
-├── Data/            # Static product catalog data
-│   ├── products.jsx
-│   └── productsv.jsx
-├── Layouts/         # Persistent app shell & shared state
-│   └── RootLayout.jsx
-├── Page/            # Route-level pages
-│   ├── BillingPage.jsx
-│   ├── ContactPage.jsx
-│   ├── FleetPage.jsx
-│   ├── HomePage.jsx
-│   ├── NotFound.jsx
-│   ├── PrivacyPolicy.jsx
-│   ├── QuotePage.jsx
-│   └── TcoPage.jsx
-├── App.jsx          # createBrowserRouter & RouterProvider setup
-├── index.css        # Global & scoped component styles
-└── main.jsx         # App entry point
-```
-
----
 
 ## Getting Started
 
