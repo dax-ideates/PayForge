@@ -1,4 +1,4 @@
-import { createBrowserRouter, RouterProvider } from "react-router";
+import { createHashRouter, RouterProvider } from "react-router";
 import RootLayout from "./Layouts/RootLayout";
 import HomePage from "./Page/HomePage";
 import FleetPage from "./Page/FleetPage";
@@ -10,7 +10,7 @@ import PrivacyPolicy from "./Page/PrivacyPolicy";
 import BillingPage from "./Page/BillingPage";
 
 // Built ONCE outside App() so React never recreates the router on re-render
-const router = createBrowserRouter([
+const router = createHashRouter([
   {
     path: "/",
     element: <RootLayout />,
