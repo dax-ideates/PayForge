@@ -1,6 +1,6 @@
 import { useRef } from "react";
 import ProductCard from "./ProductCard";
-import {productshorizontal} from "./products";
+import {productshorizontal} from "../Data/products";
 
 function ProductGrid({onAddToCart}) {
   const rowRef = useRef(null);

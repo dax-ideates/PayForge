@@ -1,8 +1,8 @@
 import ItemCart from "./itemcart";
-
+import { useNavigate } from "react-router";
 
 function Cart({ onClose, inCart=[]}) {
-  //there should be "open cart on new page option too"
+  const navigate = useNavigate();
   const previewItems =inCart.slice(0, 2);
   let extraCount = inCart.length - 2;
   return (
@@ -27,7 +27,13 @@ function Cart({ onClose, inCart=[]}) {
         <div className="more-items">+{extraCount} more item(s) in cart</div>
       )}
 
-      <button className="view-cart-btn">
+      <button
+        className="view-cart-btn"
+        onClick={() => {
+          navigate("/billing");
+          onClose();
+        }}
+      >
         View all &amp; proceed to billing →
       </button>
     </div>

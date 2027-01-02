@@ -1,10 +1,13 @@
+import logoImg from "../assets/logo.webp";
+import { Navigate, useNavigate } from "react-router";
 function Footer() {
+const navigate = useNavigate();
   return (
     <footer className="footer">
       <div className="footer-container">
         <div className="footer-brand">
           <div className="footer-logo">
-            <img src="/logo.webp" alt="PayForge logo" height={34} width={34} />
+            <img src={logoImg} alt="PayForge logo" height={34} width={34} />
             <span className="accent-font">PayForge</span>
           </div>
           <p className="footer-tagline">
@@ -15,7 +18,7 @@ function Footer() {
             <button type="button" className="footer-btn-primary">
               Request Bulk Quote
             </button>
-            <button type="button" className="footer-btn-secondary">
+            <button type="button" className="footer-btn-secondary" onClick={()=>{navigate('/contact');}}>
               Contact Sales
             </button>
           </div>

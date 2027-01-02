@@ -1,5 +1,5 @@
 import ProductCard from "./ProductCard";
-import { productsvertical } from "./productsv";
+import { productsvertical } from "../Data/productsv";
 
 function CatalogGrid({onAddToCart}) {
   return (
