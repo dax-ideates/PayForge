@@ -7,7 +7,7 @@ function getNumericPrice(price) {
 }
 
 function BillingPage() {
-  const { inCart = [], setCart } = useOutletContext();
+  const { inCart = [], setCart, inQuote=[], addToQuote } = useOutletContext();
 
   let subtotal = 0;
   let unitz = 0;
@@ -202,7 +202,7 @@ function BillingPage() {
           <button type="button" className="pf-billing-confirm-btn pf-btn-full">
             Confirm Order &amp; Generate Invoice →
           </button>
-          <button type="button" className="pf-btn-ghost pf-btn-full">
+          <button type="button" className="pf-btn-ghost pf-btn-full" onClick={()=>{addToQuote(inCart)}}>
             Save as Draft Quote
           </button>
 
